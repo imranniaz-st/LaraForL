@@ -1,0 +1,9 @@
+{
+  "php_versions": [],
+  "projects": [
+    {
+      "path": "/home/zday/Documents/mmart",
+      "laravel": true
+    }
+  ]
+}
